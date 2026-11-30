@@ -1,5 +1,8 @@
 # Observer API – _Mutation-Based Reactivity for JavaScript_
 
+> [!IMPORTANT]
+> 🚀 **Observer is transitioning from "@webqit/observer" to "@convergentmachines/delta-api" on github, and to "@cvgt/delta-api" on npm.**
+
 [![npm version][npm-version-src]][npm-version-href]
 <!-- [![npm downloads][npm-downloads-src]][npm-downloads-href] -->
 [![bundle][bundle-src]][bundle-href]

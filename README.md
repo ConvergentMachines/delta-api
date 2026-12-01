@@ -7,6 +7,9 @@
 
 ---
 
+> [!IMPORTANT]
+> 🚀 **Observer is transitioning from "@webqit/observer" to "@convergentmachines/delta-api".**
+
 Observe and intercept operations on arbitrary JavaScript objects and arrays using a utility-first, general-purpose reactivity API!
 
 This API re-explores the unique design of the retired [Object.observe()](https://web.dev/es7-observe/) API and unifies that with the rest of JavaScript's metaprogramming APIs: `Proxies`, `Reflect`, `Object`!
